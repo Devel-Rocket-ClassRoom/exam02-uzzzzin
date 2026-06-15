@@ -1,0 +1,201 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Default">
+      <UniqueIdentifier>{caacc13d-3424-47fb-a846-4e034a29f77c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="0. Define">
+      <UniqueIdentifier>{d2bc9ad5-9c5d-43d3-9a77-842825000fd8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="1. Manager">
+      <UniqueIdentifier>{b22fe19b-5e09-4377-93b9-d03fcc0af326}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="1. Manager\0. Singleton">
+      <UniqueIdentifier>{275d9dfa-232a-463c-912f-2913da5a418d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="1. Manager\1. ProjectMgr">
+      <UniqueIdentifier>{74f6a270-5980-4d07-a129-6b84e0e0f3fd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="1. Manager\3. KeyMgr">
+      <UniqueIdentifier>{6a82a8bf-1066-44e1-a724-60431fc49a8f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="1. Manager\2. TimeMgr">
+      <UniqueIdentifier>{2bb02607-74dc-47cd-b774-dd2e20ef9032}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="1. Manager\4. LevelMgr">
+      <UniqueIdentifier>{7a70d6c2-fd95-47d8-92b3-d163113f39ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="1. Manager\5. RenderMgr">
+      <UniqueIdentifier>{66bef0f6-2f25-4309-bbb7-7e084e93dde5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="2. Level">
+      <UniqueIdentifier>{5e0cff4e-b94d-457d-ba6e-c66f272e0892}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="3. GameObject">
+      <UniqueIdentifier>{ecdf6577-36bf-4402-a187-5a3010dd1610}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="3. GameObject\0. CGameObject">
+      <UniqueIdentifier>{36944737-0a69-4c77-94a2-43d670bb9814}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="4. Component">
+      <UniqueIdentifier>{8854816b-91ef-4c64-9949-c07b61279f1d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="4. Component\0. Component">
+      <UniqueIdentifier>{d6cafbb2-e33a-4251-b4cb-319b54bbdbdd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="4. Component\1. Transform">
+      <UniqueIdentifier>{4c44c2d2-27df-4d8a-8513-b35985d330f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="4. Component\2. Movement">
+      <UniqueIdentifier>{e52caf86-acff-4fa9-b810-5763e027778f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="5. Contents">
+      <UniqueIdentifier>{940dbfe0-143e-43ff-b752-b1fdec4880dd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="5. Contents\1. Player">
+      <UniqueIdentifier>{605652ff-8dfc-4415-8b59-d69691fb03e0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="4. Component\4. Render Component">
+      <UniqueIdentifier>{9bc6b206-e533-485c-83d1-6ebdcf4e4971}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="5. Contents\2. BG">
+      <UniqueIdentifier>{55bae6ef-c94a-4249-bbc8-cbda4389fe23}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="1. Manager\6. GameSystemMgr">
+      <UniqueIdentifier>{29bcfa35-a3ac-4dc6-a5de-2ad2aaa3fc12}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="1. Manager\7. CollisionMgr">
+      <UniqueIdentifier>{edde41e3-9522-4bbf-8de3-a1558b7a251d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="5. Contents\3. Enemy">
+      <UniqueIdentifier>{aa70d905-4f24-42ce-94b8-7e77ef40d99d}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CLevel.cpp">
+      <Filter>2. Level</Filter>
+    </ClCompile>
+    <ClCompile Include="CKeyMgr.cpp">
+      <Filter>1. Manager\3. KeyMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CLevelMgr.cpp">
+      <Filter>1. Manager\4. LevelMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CTimeMgr.cpp">
+      <Filter>1. Manager\2. TimeMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CProjectMgr.cpp">
+      <Filter>1. Manager\1. ProjectMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>0. Define</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>Default</Filter>
+    </ClCompile>
+    <ClCompile Include="CGameObject.cpp">
+      <Filter>3. GameObject\0. CGameObject</Filter>
+    </ClCompile>
+    <ClCompile Include="CRenderMgr.cpp">
+      <Filter>1. Manager\5. RenderMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CComponent.cpp">
+      <Filter>4. Component\0. Component</Filter>
+    </ClCompile>
+    <ClCompile Include="CTransform.cpp">
+      <Filter>4. Component\1. Transform</Filter>
+    </ClCompile>
+    <ClCompile Include="CMovement.cpp">
+      <Filter>4. Component\2. Movement</Filter>
+    </ClCompile>
+    <ClCompile Include="LevelContents.cpp">
+      <Filter>5. Contents</Filter>
+    </ClCompile>
+    <ClCompile Include="CPlayer.cpp">
+      <Filter>5. Contents\1. Player</Filter>
+    </ClCompile>
+    <ClCompile Include="CRenderComponent.cpp">
+      <Filter>4. Component\4. Render Component</Filter>
+    </ClCompile>
+    <ClCompile Include="CBackGround.cpp">
+      <Filter>5. Contents\2. BG</Filter>
+    </ClCompile>
+    <ClCompile Include="CEnemy.cpp">
+      <Filter>5. Contents\3. Enemy</Filter>
+    </ClCompile>
+    <ClCompile Include="CGameSystemMgr.cpp">
+      <Filter>1. Manager\6. GameSystemMgr</Filter>
+    </ClCompile>
+    <ClCompile Include="CCollisionMgr.cpp">
+      <Filter>1. Manager\7. CollisionMgr</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CLevel.h">
+      <Filter>2. Level</Filter>
+    </ClInclude>
+    <ClInclude Include="CSingleton.h">
+      <Filter>1. Manager\0. Singleton</Filter>
+    </ClInclude>
+    <ClInclude Include="CKeyMgr.h">
+      <Filter>1. Manager\3. KeyMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CLevelMgr.h">
+      <Filter>1. Manager\4. LevelMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CTimeMgr.h">
+      <Filter>1. Manager\2. TimeMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CProjectMgr.h">
+      <Filter>1. Manager\1. ProjectMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>0. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="enum.h">
+      <Filter>0. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="define.h">
+      <Filter>0. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="struct.h">
+      <Filter>0. Define</Filter>
+    </ClInclude>
+    <ClInclude Include="CGameObject.h">
+      <Filter>3. GameObject\0. CGameObject</Filter>
+    </ClInclude>
+    <ClInclude Include="CRenderMgr.h">
+      <Filter>1. Manager\5. RenderMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CComponent.h">
+      <Filter>4. Component\0. Component</Filter>
+    </ClInclude>
+    <ClInclude Include="CTransform.h">
+      <Filter>4. Component\1. Transform</Filter>
+    </ClInclude>
+    <ClInclude Include="CMovement.h">
+      <Filter>4. Component\2. Movement</Filter>
+    </ClInclude>
+    <ClInclude Include="CPlayer.h">
+      <Filter>5. Contents\1. Player</Filter>
+    </ClInclude>
+    <ClInclude Include="CRenderComponent.h">
+      <Filter>4. Component\4. Render Component</Filter>
+    </ClInclude>
+    <ClInclude Include="CBackGround.h">
+      <Filter>5. Contents\2. BG</Filter>
+    </ClInclude>
+    <ClInclude Include="CEnemy.h">
+      <Filter>5. Contents\3. Enemy</Filter>
+    </ClInclude>
+    <ClInclude Include="CGameSystemMgr.h">
+      <Filter>1. Manager\6. GameSystemMgr</Filter>
+    </ClInclude>
+    <ClInclude Include="CCollisionMgr.h">
+      <Filter>1. Manager\7. CollisionMgr</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="TODO.md" />
+  </ItemGroup>
+</Project>
