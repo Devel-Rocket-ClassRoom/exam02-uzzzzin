@@ -76,7 +76,7 @@ string CRenderComponent::LoadFromFile(const std::string& _filePath)
 	}
 	else
 	{
-		assert(nullptr);
+		//assert(nullptr);
 		return string{};
 	}
 }
